@@ -1,6 +1,6 @@
 # WarZone Caucasus – Dynamic Sector Campaign
 
-**Pre-release: [v4.65](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65) (2026-12-23) · Latest full release: [V4.56](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/V4.56) · DCS World · Caucasus · Dynamic PvE / PvPvE**
+**Latest mission release: [v4.65](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65) (2026-12-23) · DCS World · Caucasus · Dynamic PvE / PvPvE**
 
 ![WarZone Caucasus logo](assets/images/WarZoneLogo.png)
 
@@ -95,7 +95,7 @@ Version 4.65 uses the same save file as every version since V4.53. Saves from v4
 
 ## Release and source-code status
 
-The newest mission is the [v4.65 pre-release](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65). See the [changelog](CHANGELOG.md) for earlier releases.
+The current downloadable mission is [v4.65](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65). See the [changelog](CHANGELOG.md) for earlier releases.
 
 The `main` branch also contains [Web Command Center source code](web/README.md) and Lua integrations for telemetry and web-based mission acceptance. These remain **separate source integrations and are not embedded in the v4.65 `.miz`**.
 
@@ -105,7 +105,7 @@ Historical packaging note: the older v4.45 release includes a `V4_55.miz` filena
 
 ## Installation and update
 
-1. Download `WarZone_IRON87_CAUCASO_DYNAMIC_SECTOR_MODERN_V4_65_EN.miz` from the [v4.65 pre-release](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65).
+1. Download `WarZone_IRON87_CAUCASO_DYNAMIC_SECTOR_MODERN_V4_65_EN.miz` from the [latest GitHub release](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/latest).
 2. Stop the current WarZone mission or dedicated server.
 3. Replace the previous mission with the new `.miz` file.
 4. Back up and keep the existing compatible persistence file.

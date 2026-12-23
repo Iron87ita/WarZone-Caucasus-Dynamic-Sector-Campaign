@@ -2,11 +2,10 @@
 
 ## Release status (updated 2026-12-23)
 
-- **Pre-release:** [v4.65](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65).
-- **Latest full release:** [V4.56](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/V4.56), which contains the `V4_54_EN` mission file.
+- **Latest mission release:** [v4.65](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65). Previous published mission: [V4.56](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/V4.56), which contains the `V4_54_EN` mission file.
 - Web Command Center modules on `main` remain separate source integrations; their presence in the repository does not mean they are embedded in a released `.miz`.
 
-## v4.65 pre-release (2026-12-23)
+## v4.65 (2026-12-23)
 
 Changes since V4.54
 
