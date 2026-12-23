@@ -1,9 +1,27 @@
 # WarZone Caucasus – Changelog
 
-## Release status (updated 2026-11-18)
+## Release status (updated 2026-12-23)
 
-- **Latest mission release:** [v4.51](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.51). Previous published mission: v4.50.
+- **Pre-release:** [v4.65](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65).
+- **Latest full release:** [V4.56](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/V4.56), which contains the `V4_54_EN` mission file.
 - Web Command Center modules on `main` remain separate source integrations; their presence in the repository does not mean they are embedded in a released `.miz`.
+
+## v4.65 pre-release (2026-12-23)
+
+Changes since V4.54
+
+- 71 land zones, with 32 new small inland zones. The four LL / ML outposts are removed.
+- Three victory goals per side.
+- Two ground fronts: the coast and the Georgian Military Road.
+- Supply lines: cut off zones get no repairs, reinforcements or cargo orders.
+- AI CAS and SEAD attack the nearest enemy zones, also from captured airfields.
+- Units in small zones spawn in dedicated areas, away from trees and buildings.
+- AI stays active with Game Master, Tactical Commander, JTAC or Observer slots.
+- Fixed: AI flights returning early for fuel, QRA pairs removed before takeoff.
+- New kneeboard.
+- Campaign saves from V4.53 onward still work.
+
+See the [v4.65 release notes](docs/releases/v4.65.md).
 
 ## v4.51 – Reactive CAP and Campaign Briefing (2026-11-18)
 

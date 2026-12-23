@@ -1,26 +1,32 @@
 # WarZone Caucasus – Dynamic Sector Campaign
 
-**Latest mission release: [v4.51](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.51) (2026-11-18) · DCS World · Caucasus · Dynamic PvE / PvPvE**
+**Pre-release: [v4.65](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65) (2026-12-23) · Latest full release: [V4.56](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/V4.56) · DCS World · Caucasus · Dynamic PvE / PvPvE**
 
 ![WarZone Caucasus logo](assets/images/WarZoneLogo.png)
 
-WarZone Caucasus is a persistent single-player and multiplayer campaign by **IRON87ITA**, built around progressive sector warfare. The operational front expands as sectors are captured, creating a focused battlefield while avoiding unnecessary AI activity across the entire map.
+WarZone Caucasus is a persistent single-player and multiplayer campaign by **IRON87ITA**, played on an open map. All 71 land zones are in play from the start, and AI activity follows the front lines and the number of players.
 
-## What’s new in v4.51
+## What’s new in v4.65
 
-- Two-aircraft reactive CAP responds to player and AI tasking and detected attacks from the nearest eligible friendly airfield.
-- Revised BARCAP airspace, NATO carrier placement, RF air tasking templates and support tracks. A hot-start BLUE Su-27 client slot is available at Sukhumi.
-- F10 commands are grouped by flight and coalition. Eligible kills and completed player tasks include 10 additional personal credits.
-- The 25-page kneeboard is free of version labels. The general, NATO and RF briefings describe the current mission.
+- 71 land zones, with 32 new small inland zones. The four LL / ML outposts are removed.
+- Three victory goals per side.
+- Two ground fronts: the coast and the Georgian Military Road.
+- Supply lines: cut off zones get no repairs, reinforcements or cargo orders.
+- AI CAS and SEAD attack the nearest enemy zones, also from captured airfields.
+- Units in small zones spawn in dedicated areas, away from trees and buildings.
+- AI stays active with Game Master, Tactical Commander, JTAC or Observer slots.
+- Fixed: AI flights returning early for fuel, QRA pairs removed before takeoff.
+- New kneeboard.
+- Campaign saves from V4.53 onward still work.
 
-See the [v4.51 release notes](docs/releases/v4.51.md) for the aircraft changes, payouts and download checksum.
+See the [v4.65 release notes](docs/releases/v4.65.md) for the download checksum and test status.
 
 ## Highlights
 
-- Fourteen strategic sectors
-- Independent NATO and RED campaign paths
+- 71 land zones open from the start
+- Three victory goals per coalition
+- Two ground fronts and supply lines
 - Persistent campaign progression
-- Dynamic sector activation
 - Player-scaled enemy air forces
 - CAP, BARCAP, CAS, SEAD and strike missions
 - Enhanced adaptive AI activity with coalition-specific F10 tempo controls
@@ -39,19 +45,14 @@ See the [v4.51 release notes](docs/releases/v4.51.md) for the aircraft changes, 
 
 ## Campaign structure
 
-### NATO progression
+BLUE starts with 31 zones and RED with 27. The other 13 start neutral. Any neutral zone can be captured in any order.
 
-```text
-3 → 2 → 1 → 6 → 7 → 8 → 9 → 10
-```
+| Coalition | Hold these zones at the same time to win |
+| --- | --- |
+| BLUE | Sukhumi-Babushara, Gudauta and Gori |
+| RED | Sochi Port, Sochi-Adler and Beslan |
 
-### RED progression
-
-```text
-3 → 4 → 5 → 11 → 12 → 13 → 14
-```
-
-Only the current front and previously unlocked sectors remain active. The campaign covers the Northern Caucasus, Mozdok, Krasnodar, the Black Sea coast, Georgia and Abkhazia.
+A zone stays supplied while friendly zones link it to one of its coalition's hubs. All zones remain in play after a victory.
 
 ## Dynamic operations
 
@@ -68,13 +69,13 @@ Players can launch or support multiple mission types through the campaign system
 
 Enemy air and ground dispatcher activity scale with the total number of active players. In AUTO, the dispatcher allows up to 3 combat flights and 2 columns per coalition for solo/duo play, increasing to 8 combat flights and 4 columns at 7+ players. Up to 1 AWACS and 2 tankers are available in addition. Zone defenses retain their intended operational strength.
 
-Open **F10 Other → 01 WarZone | Flight → 01 Missions** for sector missions, friendly AI escorts, enemy AI intercepts, the current task, cancellation and the AI task guide. Check reactive CAP status under **02 WarZone | Coalition → 02 Intelligence**. The coalition tempo and column controls are under **Missions → Friendly AI → Operations**.
+Open **F10 Other → WZ Flight** for new missions, AI escorts, enemy AI intercepts, the current task, cancellation and AI control. Open **F10 Other → WZ Team** for zones, tankers, quick reaction patrols and coalition resources.
 
-Choose **Friendly AI** to protect a live friendly flight, or **Enemy AI** to intercept/attack an opposing group. Standard escort requires five minutes airborne within 5 NM; cargo escort requires confirmed delivery and at least 60 seconds nearby. Assigned-group tracks and catalogs update every 30 seconds. Personal bonuses require safe RTB.
+Choose **Escort AI** to protect a live friendly flight, or **Enemy AI** to intercept or attack an opposing group. Standard escort requires five minutes airborne within 5 NM; cargo escort requires confirmed delivery and at least 60 seconds nearby. Assigned-group tracks and catalogs update every 30 seconds. Personal bonuses require safe RTB.
 
 Combat AI receives role tasking after takeoff. Regular CAP covers its assigned friendly sector, BARCAP patrols the Central Air Corridor, and reactive CAP investigates an alert. Combat flights return at 30% internal fuel or earlier if measured burn requires more reserve. A flight whose recovery runway changes hands can divert to another friendly airfield.
 
-See the [English AI control and task guide](docs/AI_CONTROL_AND_TASKS.md).
+The [AI control and task guide](docs/AI_CONTROL_AND_TASKS.md) was written for v4.49, so some F10 menu names differ.
 
 ## Persistence
 
@@ -90,27 +91,27 @@ Purchased units now retain:
 
 Shop units remain separate from the standard ZoneCommander respawn tables, preserving zone defence, capture, counterattack and garrison behaviour.
 
-Version 4.51 retains the campaign persistence filename and save schema. No save migration is introduced; back up an existing save before upgrading. AI tempo selections and live AI task assignments apply to the current mission session.
+Version 4.65 uses the same save file as every version since V4.53. Saves from v4.51 and earlier belong to the previous sector campaign and are not loaded. AI tempo selections and live AI task assignments apply to the current mission session.
 
 ## Release and source-code status
 
-The current downloadable mission is [v4.51](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.51). See the [changelog](CHANGELOG.md) for earlier releases.
+The newest mission is the [v4.65 pre-release](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65). See the [changelog](CHANGELOG.md) for earlier releases.
 
-The `main` branch also contains [Web Command Center source code](web/README.md) and Lua integrations for telemetry and web-based mission acceptance. These remain **separate source integrations and are not embedded in the v4.51 `.miz`**.
+The `main` branch also contains [Web Command Center source code](web/README.md) and Lua integrations for telemetry and web-based mission acceptance. These remain **separate source integrations and are not embedded in the v4.65 `.miz`**.
 
-The release notes list the archive, kneeboard, briefing and simulated Lua checks performed on the published package. In-simulator flight testing is pending.
+The v4.65 mission passed archive, script and simulated campaign checks. In-simulator flight testing is pending.
 
 Historical packaging note: the older v4.45 release includes a `V4_55.miz` filename whose published SHA-256 matches the v4.45 asset. That filename does not establish a newer build.
 
 ## Installation and update
 
-1. Download `WarZone_IRON87_CAUCASO_DYNAMIC_SECTOR_MODERN_V4_51.miz` from the [latest GitHub release](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/latest).
+1. Download `WarZone_IRON87_CAUCASO_DYNAMIC_SECTOR_MODERN_V4_65_EN.miz` from the [v4.65 pre-release](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65).
 2. Stop the current WarZone mission or dedicated server.
 3. Replace the previous mission with the new `.miz` file.
 4. Back up and keep the existing compatible persistence file.
 5. Start the mission and continue the campaign.
 
-No campaign reset is required when upgrading from a compatible version.
+No campaign reset is required when upgrading from V4.53 or later.
 
 ## Community
 
