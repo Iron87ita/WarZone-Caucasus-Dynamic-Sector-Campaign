@@ -1,0 +1,32 @@
+name: Publish WarZone v5.8
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'releases/v5.8/**'
+      - 'docs/releases/v5.8.md'
+      - '.github/workflows/publish-v5.8.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: warzone-release-v5.8
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the release package
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish v5.8
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 releases/v5.8/publish_release.py

@@ -1,9 +1,29 @@
 # WarZone Caucasus – Changelog
 
-## Release status (updated 2026-12-23)
+## Release status (updated 2026-12-30)
 
-- **Latest mission release:** [v4.65](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65). Previous published mission: [V4.56](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/V4.56), which contains the `V4_54_EN` mission file.
+- **Latest mission release:** [v5.8](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v5.8). Previous published mission: [v4.65](https://github.com/Iron87ita/WarZone-Caucasus-Dynamic-Sector-Campaign/releases/tag/v4.65), the last version of the V4 campaign.
 - Web Command Center modules on `main` remain separate source integrations; their presence in the repository does not mean they are embedded in a released `.miz`.
+
+## v5.8 – Player Campaign (2026-12-30)
+
+Changes since V4.65
+
+- Player campaign: choose an aircraft and fly one mission at a time. Your result moves the front, and AI aircraft support you.
+- Three proposals that suit your aircraft: CAS, SEAD, ESCORT, DEFENSE or AIRLIFT.
+- Life, difficulty and defenses of every zone on the F10 map. At 35% life the garrison surrenders and a transport occupies the zone.
+- Resources and 13 factories pay for repairs, zone levels, CAP flights and counterattacks.
+- Airport air defenses on four levels, up to SA-10 or Patriot.
+- Enemy CAP with random aircraft, number, base and area. Counterattacks are announced 6 to 9 minutes before.
+- 26 FARPs, 13 for each side, with dynamic slots for helicopters.
+- Dynamic slots on CVN-73, USS Tarawa and Admiral Kuznetsov. The BLUE ships are now off Sochi.
+- Ground command menu for Tactical Commander, JTAC and Game Master slots.
+- HIMARS and ballistic missile batteries fire at enemy zones.
+- Messages to both sides when an attack on a zone begins.
+- New briefing and 12-page kneeboard.
+- New save file. V4 campaigns are not read or changed.
+
+See the [v5.8 release notes](docs/releases/v5.8.md).
 
 ## v4.65 (2026-12-23)
 
